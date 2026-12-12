@@ -314,10 +314,11 @@ export function Booking() {
               )}
             </form>
             <div className="booking-help">
-              <BlurText as="p" id="booking-help">
-                La richiesta si apre su WhatsApp. Disponibilità e tariffe da
-                confermare.
-              </BlurText>
+              <p id="booking-help">
+                Il modulo non invia la richiesta. Il pulsante apre WhatsApp con
+                le date e il numero di ospiti già inseriti. Il messaggio parte
+                solo se lo invii tu. Disponibilità e tariffe da confermare.
+              </p>
               <BlurText as="p" aria-live="polite">
                 {nights > 0
                   ? `${nights} ${nights === 1 ? "notte" : "notti"} · ${stay.adults + stay.children} ${stay.adults + stay.children === 1 ? "ospite" : "ospiti"}`
