@@ -65,3 +65,10 @@ Local adaptations:
 The Agrosilente SVG mark is a local vector reconstruction of the logo shown in the user's supplied moodboard. The opening sequence follows the public Organiq reference's build → wordmark → progress completion → upward curtain structure, implemented locally without copying its branding or assets.
 
 Additional Agrosilente adaptations: Dock renders text-only controls while retaining the proximity spring. BlurText preserves rich text markup, repeats on viewport re-entry, adds scroll-linked exit blur/opacity, and respects reduced motion. Form controls and persistent navigation remain legible during interaction.
+
+## Font inclusi nella distribuzione
+
+- manrope (Fontsource 5.3.0, SIL Open Font License 1.1): [copyright e licenza](public/licenze-font/manrope.txt).
+- cormorant-garamond (Fontsource 5.3.0, SIL Open Font License 1.1): [copyright e licenza](public/licenze-font/cormorant-garamond.txt).
+
+I file dei font sono serviti dal sito, non da una CDN di font. I testi di licenza provengono dai pacchetti alla versione fissata nel lockfile.
